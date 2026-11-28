@@ -1,0 +1,17 @@
+{
+    "name": "ucashier/ucashier-sdk",
+    "description": "Minimal UCashier merchant open API client",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/ucashier/UCashier-USDT-Payment/tree/main/php-sdk",
+    "require": {
+        "php": ">=7.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ucashier\\Sdk\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ucashier-sdk",
+  "version": "1.0.0",
+  "description": "Minimal UCashier merchant open API client",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ucashier/UCashier-USDT-Payment.git",
+    "directory": "nodejs-sdk"
+  },
+  "homepage": "https://github.com/ucashier/UCashier-USDT-Payment/tree/main/nodejs-sdk",
+  "keywords": [
+    "ucashier",
+    "usdt",
+    "usdc",
+    "payment"
+  ],
+  "license": "MIT"
+}

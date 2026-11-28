@@ -114,3 +114,17 @@ Register a test account, complete a first collection, and check the callback aga
 | Website | https://www.ucashier.ink/ |
 | Telegram | https://t.me/UC_INK |
 | Email | support@ucashier.ink |
+
+## Server-side SDKs
+
+Official SDKs in five languages handle request signing, collection orders, payouts, reconciliation queries, and callback verification. None of them has third-party runtime dependencies.
+
+| Language | Directory | Runtime |
+| --- | --- | --- |
+| Go | [go-sdk](./go-sdk) | Go 1.18+ |
+| Java | [java-sdk](./java-sdk) | Java 8+ |
+| Node.js | [nodejs-sdk](./nodejs-sdk) | Node.js 18+ |
+| PHP | [php-sdk](./php-sdk) | PHP 7.2+ |
+| Python | [python-sdk](./python-sdk) | Python 3.7+ |
+
+Keep the appSecret on your server only. To report a security issue, see [SECURITY.md](./SECURITY.md).

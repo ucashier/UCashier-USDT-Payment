@@ -1,0 +1,22 @@
+.DS_Store
+.idea/
+.vscode/
+.env
+*.log
+
+# Java
+target/
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# Node.js
+node_modules/
+
+# PHP
+vendor/
+composer.lock

@@ -114,3 +114,17 @@ UCashier 适合已经拥有产品和订单系统，希望拓展稳定币收付�
 | 官方网站 | https://www.ucashier.ink/ |
 | Telegram | https://t.me/UC_INK |
 | Email | support@ucashier.ink |
+
+## 后端 SDK
+
+五种语言的官方 SDK 封装了加签、收款下单、出款、对账和回调验签，均无第三方运行时依赖。
+
+| 语言 | 目录 | 运行环境 |
+| --- | --- | --- |
+| Go | [go-sdk](./go-sdk) | Go 1.18+ |
+| Java | [java-sdk](./java-sdk) | Java 8+ |
+| Node.js | [nodejs-sdk](./nodejs-sdk) | Node.js 18+ |
+| PHP | [php-sdk](./php-sdk) | PHP 7.2+ |
+| Python | [python-sdk](./python-sdk) | Python 3.7+ |
+
+appSecret 只能放在服务端。发现安全问题请按 [SECURITY.md](./SECURITY.md) 报告。

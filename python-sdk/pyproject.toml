@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucashier-sdk"
+version = "1.0.0"
+description = "Minimal UCashier merchant open API client"
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://github.com/ucashier/UCashier-USDT-Payment/tree/main/python-sdk"
+
+[tool.setuptools]
+py-modules = ["ucashier"]
