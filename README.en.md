@@ -127,4 +127,3 @@ Official SDKs in five languages handle request signing, collection orders, payou
 | PHP | [php-sdk](./php-sdk) | PHP 7.2+ |
 | Python | [python-sdk](./python-sdk) | Python 3.7+ |
 
-Keep the appSecret on your server only. To report a security issue, see [SECURITY.md](./SECURITY.md).

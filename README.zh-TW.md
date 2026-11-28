@@ -127,4 +127,3 @@ UCashier 適合已經擁有產品和訂單系統，希望拓展穩定幣收付�
 | PHP | [php-sdk](./php-sdk) | PHP 7.2+ |
 | Python | [python-sdk](./python-sdk) | Python 3.7+ |
 
-appSecret 只能放在服務端。發現安全問題請按 [SECURITY.md](./SECURITY.md) 回報。
